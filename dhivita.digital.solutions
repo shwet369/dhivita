@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dhivita - AI Growth for Car Dealers & Real Estate</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{ --green:#00FF88; --black:#000; --card:#111; }
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--black);color:#fff;font-family:'Inter',sans-serif;overflow-x:hidden}
+h1,h2{font-family:'Playfair Display',serif}
+.green{color:var(--green)}
+.btn{background:var(--green);color:#000;padding:16px 32px;border-radius:50px;font-weight:800;text-decoration:none;display:inline-block;margin-top:20px;transition:.3s}
+.btn:hover{transform:scale(1.05);box-shadow:0 0 30px rgba(0,255,136,.5)}
+.section{padding:80px 20px;text-align:center;max-width:900px;margin:auto}
+.card{background:var(--card);border:1px solid #222;padding:28px;border-radius:20px;margin:18px 0;text-align:left;transition:.4s}
+.card:hover{border-color:var(--green);transform:translateY(-5px)}
+.card img{width:100%;height:220px;object-fit:cover;border-radius:15px;margin-bottom:15px}
+.hero-img{width:100%;max-width:800px;height:320px;object-fit:cover;border-radius:20px;margin:25px 0;border:1px solid #222}
+p{color:#ccc;line-height:1.7;margin:12px 0}
+input,select{width:100%;padding:14px;margin:8px 0;border-radius:10px;border:1px solid #333;background:#111;color:#fff}
+.hero-bg{position:absolute;top:-100px;left:50%;transform:translateX(-50%);width:600px;height:600px;background:radial-gradient(circle, rgba(0,255,136,.25), transparent 70%);filter:blur(40px);z-index:-1}
+.reveal{opacity:0;transform:translateY(40px);transition:all .8s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.float{animation:float 3s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.marquee{overflow:hidden;white-space:nowrap;border-top:1px solid #222;border-bottom:1px solid #222;padding:15px 0;color:var(--green);font-weight:700}
+.marquee span{display:inline-block;animation:scroll 15s linear infinite}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.socials{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+.socials a{background:#111;border:1px solid #333;color:#fff;padding:12px 20px;border-radius:50px;text-decoration:none;font-weight:600;font-size:14px}
+.socials a:hover{border-color:var(--green);color:var(--green)}
+@media(max-width:600px){h1{font-size:28px!important}.section{padding:50px 16px}.hero-img{height:200px}.card img{height:180px}}
+</style>
+</head>
+<body>
+
+<div class="section reveal" style="position:relative">
+<div class="hero-bg"></div>
+<p class="green"><b>DHIVITA DIGITAL SOLUTIONS</b></p>
+<h1 style="font-size:44px;line-height:1.2">Get <span class="green">20% More Test Drives / Site Visits</span> in 30 Days</h1>
+<p>AI replies in 10 seconds. Books Test Drives & Site Visits automatically. Even at night.</p>
+<img class="hero-img" src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=1200&q=80" alt="Business Growth Meeting">
+<p><b>No Result, No Pay.</b></p>
+<a class="btn float" href="https://wa.me/917420819891?text=Hi%20Dhivita,%20I%20want%20FREE%20Demo">DM DEMO - Get FREE Demo</a>
+<p style="font-size:13px">7-Day Free Pilot • For Car Dealers & Real Estate Only</p>
+</div>
+
+<div class="marquee"><span>AI AUTOMATION • 10 SEC REPLY • TEST DRIVE BOOKING • SITE VISIT BOOKING • NO RESULT NO PAY • AI AUTOMATION • 10 SEC REPLY • TEST DRIVE BOOKING • SITE VISIT BOOKING • NO RESULT NO PAY •&nbsp;</span></div>
+
+<div class="section reveal">
+<h2>Why Are You Losing Leads?</h2>
+<div class="card">❌ Lead comes in, you reply after 2 hours<br>❌ By then, client is already with another dealer<br>❌ Night leads go cold by morning</div>
+<div class="card">✅ <span class="green">Dhivita AI replies in 10 seconds</span><br>✅ Test Drive / Site Visit auto-booked<br>✅ Reminder sent by AI - Less No-Show</div>
+</div>
+
+<div class="section reveal">
+<h2>How It Works - <span class="green">No-Risk Blueprint</span></h2>
+<div class="card"><b>1. Share Leads</b><br>Share your Instagram / WhatsApp / Website leads.</div>
+<div class="card"><b>2. 7-Day Free Pilot</b><br>We build live AI for you, in your brand name.</div>
+<div class="card"><b>3. Pay Only If You Keep It</b><br>Like it, keep it. Don't like it, cancel. No Result, No Pay.</div>
+<a class="btn" href="https://wa.me/917420819891?text=Hi%20Dhivita,%20I%20want%20FREE%20Demo">Start 7-Day Free Pilot</a>
+</div>
+
+<div class="section reveal">
+<h2>Who We Serve</h2>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1200&q=80" alt="Car Dealer">
+<b>🚗 Car Dealers</b><br>New + Used Car Dealers. Test Drive booking automation.<br><br><span class="green">Get 20% More Test Drives →</span>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=80" alt="Real Estate">
+<b>🏠 Real Estate</b><br>Builders + Agents. Site Visit booking automation.<br><br><span class="green">Get 20% More Site Visits →</span>
+</div>
+<p style="font-size:13px">We also help Clinics, Salons & Startups with Data, Design & Funnels - Ask on WhatsApp after Demo.</p>
+</div>
+
+<div class="section reveal">
+<h2>Get Your <span class="green">FREE Demo</span></h2>
+<p>Fill the form or WhatsApp directly - fastest response is WhatsApp.</p>
+<form>
+<input type="text" placeholder="Full Name" required>
+<input type="text" placeholder="Business Name" required>
+<input type="text" placeholder="WhatsApp Number" required>
+<select><option>Car Dealer</option><option>Real Estate</option><option>Clinic / Other</option></select>
+<a class="btn" href="https://wa.me/917420819891?text=Hi%20Dhivita,%20I%20want%20FREE%20Demo">Start FREE Demo on WhatsApp</a>
+</form>
+</div>
+
+<!-- CONTACT + SOCIALS -->
+<div class="section reveal" style="padding-top:20px">
+<h2>Connect With <span class="green">Dhivita</span></h2>
+<p>📍 Loni Kand, Pune, Maharashtra, India<br>📞 WhatsApp: +91 7420819891<br>✉️ Email: hello@dhivita.com</p>
+<div class="socials">
+<a href="https://wa.me/917420819891" target="_blank">💬 WhatsApp</a>
+<a href="https://instagram.com/dhivita.digital.solutions" target="_blank">📸 Instagram</a>
+<a href="https://facebook.com/dhivita.digital.solutions" target="_blank">📘 Facebook</a>
+<a href="https://linkedin.com/in/dhivita-digital-solutions" target="_blank">💼 LinkedIn</a>
+</div>
+<p style="font-size:12px;margin-top:20px;color:#888">Replace Facebook & LinkedIn links with your real profile links if different.</p>
+</div>
+
+<footer style="padding:20px;text-align:center;color:#888;font-size:13px">© 2026 Dhivita — Data • Design • Funnels • AI<br>Instagram: @dhivita.digital.solutions | WhatsApp: +91 7420819891</footer>
+
+<script>
+const observer = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('visible') })
+},{threshold:0.1});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
