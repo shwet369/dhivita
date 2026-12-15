@@ -3,111 +3,240 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dhivita - AI Growth for Car Dealers & Real Estate</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<title>Dhivita - AI Growth for Car Dealers & Real Estate | 7-Day Free Pilot</title>
+<meta name="description" content="Dhivita AI replies in 10 seconds and books Test Drives & Site Visits automatically. 7-Day Free Pilot for Car Dealers & Real Estate. No Result, No Pay.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
 <style>
-:root{ --green:#00FF88; --black:#000; --card:#111; }
+:root{ --green:#00FF88; --green2:#00D4FF; --black:#000; --card:#0f0f0f; --border:#222; }
 *{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{background:var(--black);color:#fff;font-family:'Inter',sans-serif;overflow-x:hidden}
-h1,h2{font-family:'Playfair Display',serif}
+h1,h2,h3{font-family:'Playfair Display',serif}
 .green{color:var(--green)}
-.btn{background:var(--green);color:#000;padding:16px 32px;border-radius:50px;font-weight:800;text-decoration:none;display:inline-block;margin-top:20px;transition:.3s}
-.btn:hover{transform:scale(1.05);box-shadow:0 0 30px rgba(0,255,136,.5)}
-.section{padding:80px 20px;text-align:center;max-width:900px;margin:auto}
-.card{background:var(--card);border:1px solid #222;padding:28px;border-radius:20px;margin:18px 0;text-align:left;transition:.4s}
-.card:hover{border-color:var(--green);transform:translateY(-5px)}
-.card img{width:100%;height:220px;object-fit:cover;border-radius:15px;margin-bottom:15px}
-.hero-img{width:100%;max-width:800px;height:320px;object-fit:cover;border-radius:20px;margin:25px 0;border:1px solid #222}
-p{color:#ccc;line-height:1.7;margin:12px 0}
-input,select{width:100%;padding:14px;margin:8px 0;border-radius:10px;border:1px solid #333;background:#111;color:#fff}
-.hero-bg{position:absolute;top:-100px;left:50%;transform:translateX(-50%);width:600px;height:600px;background:radial-gradient(circle, rgba(0,255,136,.25), transparent 70%);filter:blur(40px);z-index:-1}
-.reveal{opacity:0;transform:translateY(40px);transition:all .8s ease}
-.reveal.visible{opacity:1;transform:translateY(0)}
-.float{animation:float 3s ease-in-out infinite}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.grad{background:linear-gradient(90deg,var(--green),var(--green2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+
+/* NAVBAR */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(0,0,0,.85);backdrop-filter:blur(12px);border-bottom:1px solid #1a1a1a}
+.nav-in{max-width:1000px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+.logo{font-weight:800;letter-spacing:.5px;font-size:17px}.logo span{color:var(--green)}
+.nav a{color:#ccc;text-decoration:none;font-size:14px;font-weight:600}
+.nav-cta{background:var(--green);color:#000!important;padding:9px 18px;border-radius:50px;font-weight:800!important}
+
+.btn{background:var(--green);color:#000;padding:16px 32px;border-radius:50px;font-weight:800;text-decoration:none;display:inline-block;margin-top:20px;transition:.3s;border:none;cursor:pointer;font-size:16px;font-family:'Inter',sans-serif}
+.btn:hover{transform:translateY(-2px) scale(1.03);box-shadow:0 0 35px rgba(0,255,136,.5)}
+.btn-outline{background:transparent;color:#fff;border:1px solid #333}
+.btn-outline:hover{border-color:var(--green);color:var(--green)}
+.section{padding:90px 20px;text-align:center;max-width:950px;margin:auto}
+.badge{display:inline-block;background:rgba(0,255,136,.12);border:1px solid rgba(0,255,136,.4);color:var(--green);padding:8px 16px;border-radius:50px;font-size:12px;font-weight:700;letter-spacing:.5px}
+h1{font-size:46px;line-height:1.15} h2{font-size:34px;line-height:1.25} p{color:#ccc;line-height:1.7;margin:12px 0}
+.sub{font-size:18px;max-width:650px;margin:14px auto}
+
+/* HERO */
+.hero{padding-top:140px;position:relative}
+.hero-bg{position:absolute;top:0;left:50%;transform:translateX(-50%);width:700px;height:500px;background:radial-gradient(circle, rgba(0,255,136,.22), transparent 70%);filter:blur(50px);z-index:-1}
+.hero-img{width:100%;max-width:800px;height:340px;object-fit:cover;border-radius:24px;margin:28px 0;border:1px solid #222;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.trust{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.trust span{background:#111;border:1px solid #222;padding:8px 14px;border-radius:50px;font-size:12px;color:#aaa}
+
+/* STATS */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.stat{background:linear-gradient(145deg,#111,#0a0a0a);border:1px solid #222;border-radius:18px;padding:22px 10px}
+.stat b{font-size:32px;color:var(--green);display:block}.stat span{font-size:13px;color:#aaa}
+
+/* MARQUEE */
 .marquee{overflow:hidden;white-space:nowrap;border-top:1px solid #222;border-bottom:1px solid #222;padding:15px 0;color:var(--green);font-weight:700}
-.marquee span{display:inline-block;animation:scroll 15s linear infinite}
+.marquee-inner{display:inline-block;animation:scroll 18s linear infinite}
 @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* CARDS */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;text-align:left;margin-top:26px}
+.card{background:var(--card);border:1px solid var(--border);padding:28px;border-radius:22px;transition:.4s;position:relative;overflow:hidden}
+.card:hover{border-color:var(--green);transform:translateY(-6px)}
+.card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--green),var(--green2));opacity:0;transition:.3s}
+.card:hover::before{opacity:1}
+.card img{width:100%;height:220px;object-fit:cover;border-radius:16px;margin-bottom:16px}
+.card h3{font-size:21px;margin-bottom:8px}
+.tag{position:absolute;top:16px;right:16px;background:var(--green);color:#000;font-size:11px;font-weight:800;padding:5px 10px;border-radius:50px}
+
+/* COMPARISON */
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:16px;text-align:left;margin-top:26px}
+.compare .old{background:#140a0a;border:1px solid #3a1a1a;border-radius:20px;padding:24px}
+.compare .new{background:linear-gradient(145deg,#0a1f14,#0a0a0a);border:1px solid rgba(0,255,136,.4);border-radius:20px;padding:24px}
+
+/* TESTIMONIALS */
+.testi-wrap{overflow:hidden;margin-top:26px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.testi-track{display:flex;gap:16px;animation:scroll 22s linear infinite;width:max-content}
+.testi{min-width:300px;background:#111;border:1px solid #222;border-radius:18px;padding:22px;text-align:left}
+.testi p{font-size:14px}.testi b{color:var(--green);font-size:13px}
+
+/* PRICING */
+.pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px;text-align:left}
+.price-card{background:#111;border:1px solid #222;border-radius:22px;padding:26px;position:relative}
+.price-card.popular{border:2px solid var(--green);transform:scale(1.02);background:linear-gradient(180deg,#0e2218,#111)}
+.price-card .price{font-size:32px;font-weight:800;margin:10px 0}.price-card ul{list-style:none;margin:14px 0}.price-card li{font-size:14px;color:#ccc;margin:8px 0;padding-left:18px;position:relative}.price-card li::before{content:'✓';position:absolute;left:0;color:var(--green);font-weight:800}
+
+/* FAQ */
+.faq{max-width:700px;margin:26px auto;text-align:left}
+.faq-item{background:#111;border:1px solid #222;border-radius:14px;margin-bottom:10px;overflow:hidden}
+.faq-q{padding:18px 20px;cursor:pointer;display:flex;justify-content:space-between;font-weight:700;font-size:15px}
+.faq-a{padding:0 20px 18px;color:#aaa;font-size:14px;line-height:1.6;display:none}
+.faq-item.open .faq-a{display:block}.faq-item.open{border-color:var(--green)}
+
+/* FORM */
+input,select{width:100%;padding:14px;margin:8px 0;border-radius:12px;border:1px solid #333;background:#111;color:#fff;font-size:16px}
+input:focus,select:focus{outline:none;border-color:var(--green)}
+.form-box{background:linear-gradient(145deg,#0f1f16,#111);border:1px solid rgba(0,255,136,.3);border-radius:24px;padding:30px;max-width:550px;margin:26px auto;text-align:left}
+.error{color:#ff6b6b;font-size:13px;display:none}
+
+/* SOCIALS + FLOAT */
 .socials{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px}
 .socials a{background:#111;border:1px solid #333;color:#fff;padding:12px 20px;border-radius:50px;text-decoration:none;font-weight:600;font-size:14px}
 .socials a:hover{border-color:var(--green);color:var(--green)}
-@media(max-width:600px){h1{font-size:28px!important}.section{padding:50px 16px}.hero-img{height:200px}.card img{height:180px}}
+.float-wa{position:fixed;bottom:20px;right:20px;z-index:99;background:#25D366;color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;text-decoration:none;box-shadow:0 10px 30px rgba(37,211,102,.4);animation:float 3s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.reveal{opacity:0;transform:translateY(30px);transition:all .7s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+.sticky-bar{position:fixed;bottom:0;left:0;right:0;z-index:90;background:rgba(0,0,0,.92);backdrop-filter:blur(10px);border-top:1px solid #222;padding:10px 16px;display:none;justify-content:space-between;align-items:center;gap:10px}
+.sticky-bar b{font-size:14px}.sticky-bar a{margin:0;padding:11px 20px;font-size:14px}
+@media(max-width:700px){h1{font-size:30px!important}h2{font-size:26px}.section{padding:60px 16px}.grid2,.compare,.pricing,.stats{grid-template-columns:1fr}.hero{padding-top:120px}.hero-img{height:210px}.sticky-bar{display:flex}body{padding-bottom:60px}.price-card.popular{transform:none}}
 </style>
 </head>
 <body>
 
-<div class="section reveal" style="position:relative">
+<nav class="nav"><div class="nav-in"><div class="logo">DHIVITA <span>•</span> DIGITAL</div><div style="display:flex;gap:18px;align-items:center"><a href="#how" style="display:none">How</a><a href="#pricing">Pricing</a><a class="nav-cta" href="https://wa.me/917420819891?text=Hi%20Dhivita%2C%20I%20want%20FREE%20Demo">FREE Demo</a></div></div></nav>
+
+<!-- HERO -->
+<div class="section hero reveal" style="position:relative">
 <div class="hero-bg"></div>
-<p class="green"><b>DHIVITA DIGITAL SOLUTIONS</b></p>
-<h1 style="font-size:44px;line-height:1.2">Get <span class="green">20% More Test Drives / Site Visits</span> in 30 Days</h1>
-<p>AI replies in 10 seconds. Books Test Drives & Site Visits automatically. Even at night.</p>
-<img class="hero-img" src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=1200&q=80" alt="Business Growth Meeting">
-<p><b>No Result, No Pay.</b></p>
-<a class="btn float" href="https://wa.me/917420819891?text=Hi%20Dhivita,%20I%20want%20FREE%20Demo">DM DEMO - Get FREE Demo</a>
-<p style="font-size:13px">7-Day Free Pilot • For Car Dealers & Real Estate Only</p>
+<span class="badge">● 7-DAY FREE PILOT • NO RESULT, NO PAY</span>
+<h1 style="margin-top:18px">Get <span class="grad">20% More Test Drives / Site Visits</span> in 30 Days</h1>
+<p class="sub">AI replies in <b style="color:#fff">10 seconds</b>. Books Test Drives &amp; Site Visits automatically. Even at night, even on Sunday.</p>
+<img class="hero-img" src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=1200&q=80" alt="Business growth meeting" loading="lazy">
+<div><a class="btn" href="https://wa.me/917420819891?text=Hi%20Dhivita%2C%20I%20want%20FREE%20Demo">Get FREE Demo →</a><br><a class="btn btn-outline" href="#how" style="margin-top:12px">See How It Works ↓</a></div>
+<div class="trust"><span>✓ No Setup Fee</span><span>✓ Your Brand Name</span><span>✓ Cancel Anytime</span></div>
+<div class="stats">
+<div class="stat"><b><span class="count" data-target="10">0</span> sec</b><span>Avg. Reply Time</span></div>
+<div class="stat"><b><span class="count" data-target="20">0</span>%</b><span>More Bookings</span></div>
+<div class="stat"><b><span class="count" data-target="7">0</span> Day</b><span>Free Pilot</span></div>
+</div>
 </div>
 
-<div class="marquee"><span>AI AUTOMATION • 10 SEC REPLY • TEST DRIVE BOOKING • SITE VISIT BOOKING • NO RESULT NO PAY • AI AUTOMATION • 10 SEC REPLY • TEST DRIVE BOOKING • SITE VISIT BOOKING • NO RESULT NO PAY •&nbsp;</span></div>
+<div class="marquee"><div class="marquee-inner"><span>AI AUTOMATION • 10 SEC REPLY • TEST DRIVE BOOKING • SITE VISIT BOOKING • NO RESULT NO PAY •&nbsp;</span><span>AI AUTOMATION • 10 SEC REPLY • TEST DRIVE BOOKING • SITE VISIT BOOKING • NO RESULT NO PAY •&nbsp;</span></div></div>
 
+<!-- BEFORE AFTER -->
 <div class="section reveal">
-<h2>Why Are You Losing Leads?</h2>
-<div class="card">❌ Lead comes in, you reply after 2 hours<br>❌ By then, client is already with another dealer<br>❌ Night leads go cold by morning</div>
-<div class="card">✅ <span class="green">Dhivita AI replies in 10 seconds</span><br>✅ Test Drive / Site Visit auto-booked<br>✅ Reminder sent by AI - Less No-Show</div>
+<h2>Without AI vs <span class="green">With Dhivita AI</span></h2>
+<div class="compare">
+<div class="old"><b>❌ WITHOUT AI</b><p>Lead at 9 PM → Reply next morning<br>Customer already bought elsewhere<br>Staff busy → Missed call = Lost deal<br>No follow-up → No-show</p></div>
+<div class="new"><b>✅ WITH DHIVITA AI</b><p>Lead at 9 PM → Reply in 10 sec<br>Test Drive auto-booked same night<br>Reminder + Follow-up by AI<br>More shows → More sales</p></div>
+</div>
 </div>
 
-<div class="section reveal">
+<!-- HOW -->
+<div class="section reveal" id="how">
 <h2>How It Works - <span class="green">No-Risk Blueprint</span></h2>
-<div class="card"><b>1. Share Leads</b><br>Share your Instagram / WhatsApp / Website leads.</div>
-<div class="card"><b>2. 7-Day Free Pilot</b><br>We build live AI for you, in your brand name.</div>
-<div class="card"><b>3. Pay Only If You Keep It</b><br>Like it, keep it. Don't like it, cancel. No Result, No Pay.</div>
-<a class="btn" href="https://wa.me/917420819891?text=Hi%20Dhivita,%20I%20want%20FREE%20Demo">Start 7-Day Free Pilot</a>
+<div class="grid2">
+<div class="card"><span class="tag">STEP 1</span><h3>1. Share Leads</h3><p>Share your Instagram / WhatsApp / Website leads. No tech knowledge needed.</p></div>
+<div class="card"><span class="tag">STEP 2</span><h3>2. 7-Day Free Pilot</h3><p>We build live AI for you, in your brand name. You see real replies.</p></div>
+<div class="card"><span class="tag">STEP 3</span><h3>3. Pay Only If You Keep It</h3><p>Like it, keep it. Don't like it, cancel. No Result, No Pay.</p></div>
+<div class="card" style="background:linear-gradient(145deg,#0a2a1a,#111)"><h3>What You Get?</h3><p>✓ 10-sec AI Reply<br>✓ Auto Booking + Reminder<br>✓ Daily Lead Report on WhatsApp</p></div>
+</div>
+<a class="btn" href="https://wa.me/917420819891?text=Hi%20Dhivita%2C%20I%20want%20FREE%20Demo">Start 7-Day Free Pilot</a>
 </div>
 
+<!-- WHO WE SERVE -->
 <div class="section reveal">
 <h2>Who We Serve</h2>
-<div class="card">
-<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1200&q=80" alt="Car Dealer">
-<b>🚗 Car Dealers</b><br>New + Used Car Dealers. Test Drive booking automation.<br><br><span class="green">Get 20% More Test Drives →</span>
+<div class="grid2">
+<div class="card"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1200&q=80" alt="Car dealer"><h3>🚗 Car Dealers</h3><p>New + Used Car Dealers. Test Drive booking automation.</p><a href="https://wa.me/917420819891?text=Hi%20Dhivita%2C%20I%20am%20a%20Car%20Dealer" style="color:var(--green);font-weight:700;text-decoration:none">Get 20% More Test Drives →</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=80" alt="Real estate"><h3>🏠 Real Estate</h3><p>Builders + Agents. Site Visit booking automation.</p><a href="https://wa.me/917420819891?text=Hi%20Dhivita%2C%20I%20am%20in%20Real%20Estate" style="color:var(--green);font-weight:700;text-decoration:none">Get 20% More Site Visits →</a></div>
 </div>
-<div class="card">
-<img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=80" alt="Real Estate">
-<b>🏠 Real Estate</b><br>Builders + Agents. Site Visit booking automation.<br><br><span class="green">Get 20% More Site Visits →</span>
-</div>
-<p style="font-size:13px">We also help Clinics, Salons & Startups with Data, Design & Funnels - Ask on WhatsApp after Demo.</p>
+<p style="font-size:13px">We also help Clinics, Salons &amp; Startups with Data, Design &amp; Funnels - Ask on WhatsApp after Demo.</p>
 </div>
 
+<!-- TESTIMONIALS -->
+<div class="section reveal" style="padding-top:10px">
+<h2>Dealers Love <span class="green">Dhivita</span></h2>
+<div class="testi-wrap"><div class="testi-track">
+<div class="testi"><p>"Pehle raat ke leads subah tak thande ho jaate the. Ab AI same minute reply karta hai. Test drives badh gayi."</p><b>— Car Dealer, Nagpur</b></div>
+<div class="testi"><p>"Site visit booking ab automatic hai. Staff ko sirf follow-up karna hai. No-show kam hua."</p><b>— Real Estate Builder</b></div>
+<div class="testi"><p>"7-day pilot me hi 3 extra bookings mili. Isliye continue kiya. No risk tha."</p><b>— Used Car Dealer</b></div>
+<div class="testi"><p>"Pehle raat ke leads subah tak thande ho jaate the. Ab AI same minute reply karta hai."</p><b>— Car Dealer, Nagpur</b></div>
+</div></div>
+<p style="font-size:12px;color:#666">* Sample testimonials - Replace with your real client reviews after pilot.</p>
+</div>
+
+<!-- PRICING -->
+<div class="section reveal" id="pricing">
+<h2>Simple <span class="green">Pricing</span></h2>
+<p>No hidden charges. Cancel anytime.</p>
+<div class="pricing">
+<div class="price-card"><b>7-DAY PILOT</b><div class="price">FREE</div><p style="font-size:13px">Try before you pay</p><ul><li>Live AI in your brand</li><li>10-sec reply</li><li>Booking + Reminder</li><li>Daily report</li></ul><a class="btn btn-outline" href="https://wa.me/917420819891?text=Hi%20Dhivita%2C%20I%20want%20FREE%20Pilot" style="width:100%;text-align:center">Start FREE Pilot</a></div>
+<div class="price-card popular"><span class="tag" style="position:static;display:inline-block;margin-bottom:10px">MOST POPULAR</span><br><b>GROWTH</b><div class="price">Custom</div><p style="font-size:13px">For 1 showroom / 1 project</p><ul><li>Everything in Pilot</li><li>Instagram + WhatsApp + Website</li><li>Follow-up automation</li><li>Weekly optimisation</li></ul><a class="btn" href="https://wa.me/917420819891?text=Hi%20Dhivita%2C%20I%20want%20Growth%20Plan" style="width:100%;text-align:center">Get Price on WhatsApp</a></div>
+<div class="price-card"><b>SCALE</b><div class="price">Custom</div><p style="font-size:13px">For multi-branch / multi-project</p><ul><li>Everything in Growth</li><li>Multi-location AI</li><li>Team dashboard</li><li>Priority support</li></ul><a class="btn btn-outline" href="https://wa.me/917420819891?text=Hi%20Dhivita%2C%20I%20want%20Scale%20Plan" style="width:100%;text-align:center">Talk to Us</a></div>
+</div>
+</div>
+
+<!-- FAQ -->
+<div class="section reveal">
+<h2>Questions? <span class="green">Answered</span></h2>
+<div class="faq">
+<div class="faq-item"><div class="faq-q">Kya mujhe tech aana chahiye? <span>+</span></div><div class="faq-a">Nahi. Hum sab setup karte hai. Aapko sirf WhatsApp pe leads ka report milta hai.</div></div>
+<div class="faq-item"><div class="faq-q">AI meri brand me reply karega? <span>+</span></div><div class="faq-a">Haan, 100% aapke showroom / brand ke naam se. Customer ko pata bhi nahi chalega ki AI hai.</div></div>
+<div class="faq-item"><div class="faq-q">Agar result na aaye to? <span>+</span></div><div class="faq-a">7-day pilot FREE hai. Pasand na aaye to cancel. No Result, No Pay.</div></div>
+<div class="faq-item"><div class="faq-q">Kitne din me live hoga? <span>+</span></div><div class="faq-a">Usually 2-3 din me aapka AI live ho jaata hai.</div></div>
+</div>
+</div>
+
+<!-- FORM -->
 <div class="section reveal">
 <h2>Get Your <span class="green">FREE Demo</span></h2>
-<p>Fill the form or WhatsApp directly - fastest response is WhatsApp.</p>
-<form>
-<input type="text" placeholder="Full Name" required>
-<input type="text" placeholder="Business Name" required>
-<input type="text" placeholder="WhatsApp Number" required>
-<select><option>Car Dealer</option><option>Real Estate</option><option>Clinic / Other</option></select>
-<a class="btn" href="https://wa.me/917420819891?text=Hi%20Dhivita,%20I%20want%20FREE%20Demo">Start FREE Demo on WhatsApp</a>
+<p>Fill the form - WhatsApp pe details ke saath khulega.</p>
+<div class="form-box">
+<form id="demoForm" novalidate>
+<label style="font-size:13px;color:#aaa">Full Name</label><input id="name" type="text" placeholder="Full Name" required>
+<label style="font-size:13px;color:#aaa">Business Name</label><input id="business" type="text" placeholder="Business Name" required>
+<label style="font-size:13px;color:#aaa">WhatsApp Number</label><input id="phone" type="tel" placeholder="10-digit WhatsApp Number" required>
+<p id="phoneError" class="error">Please enter a valid 10-digit number.</p>
+<label style="font-size:13px;color:#aaa">Business Type</label><select id="type"><option>Car Dealer</option><option>Real Estate</option><option>Clinic / Other</option></select>
+<button type="submit" class="btn" style="width:100%">Start FREE Demo on WhatsApp →</button>
 </form>
 </div>
+</div>
 
-<!-- CONTACT + SOCIALS -->
-<div class="section reveal" style="padding-top:20px">
+<div class="section reveal" style="padding-top:10px">
 <h2>Connect With <span class="green">Dhivita</span></h2>
-<p>📍Nagpur, Maharashtra, India <br>📞 WhatsApp: +91 7420819891<br>✉️ Email: hello@dhivita.com</p>
+<p>📍 Nagpur, Maharashtra, India<br>📞 WhatsApp: +91 7420819891<br>✉️ Email: hello@dhivita.com</p>
 <div class="socials">
-<a href="https://wa.me/917420819891" target="_blank">💬 WhatsApp</a>
-<a href="https://instagram.com/dhivita.digital.solutions" target="_blank">📸 Instagram</a>
-<a href="https://facebook.com/dhivita.digital.solutions" target="_blank">📘 Facebook</a>
-<a href="https://linkedin.com/in/dhivita-digital-solutions" target="_blank">💼 LinkedIn</a>
+<a href="https://wa.me/917420819891" target="_blank" rel="noopener">💬 WhatsApp</a>
+<a href="https://instagram.com/dhivita.digital.solutions" target="_blank" rel="noopener">📸 Instagram</a>
+<a href="https://www.facebook.com/61588110833747" target="_blank" rel="noopener">📘 Facebook</a>
+<a href="https://linkedin.com/in/dhivita-digital-solutions" target="_blank" rel="noopener">💼 LinkedIn</a>
 </div>
-<p style="font-size:12px;margin-top:20px;color:#888"></p>
+<p style="font-size:12px;margin-top:20px;color:#888">By Shweta Bhoyar | Dhivita Digital Solutions</p>
 </div>
 
-<footer style="padding:20px;text-align:center;color:#888;font-size:13px">© 2026 Dhivita — Data • Design • Funnels • AI<br>Instagram: @dhivita.digital.solutions | WhatsApp: +91 7420819891</footer>
+<footer style="padding:20px;text-align:center;color:#888;font-size:13px;padding-bottom:30px">© 2026 Dhivita — Data • Design • Funnels • AI<br>Instagram: @dhivita.digital.solutions | WhatsApp: +91 7420819891</footer>
+
+<a class="float-wa" href="https://wa.me/917420819891?text=Hi%20Dhivita%2C%20I%20want%20FREE%20Demo" target="_blank" aria-label="WhatsApp">💬</a>
+<div class="sticky-bar"><div><b>7-Day FREE Pilot</b><br><span style="font-size:12px;color:#aaa">No Result, No Pay</span></div><a class="btn" href="https://wa.me/917420819891?text=Hi%20Dhivita%2C%20I%20want%20FREE%20Demo">Get Demo →</a></div>
 
 <script>
-const observer = new IntersectionObserver((entries)=>{
-  entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('visible') })
-},{threshold:0.1});
+const observer = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('visible') }) },{threshold:0.1});
 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+document.querySelectorAll('.faq-q').forEach(q=>{ q.addEventListener('click',()=>{ q.parentElement.classList.toggle('open') }) });
+const counters = document.querySelectorAll('.count');
+const cObs = new IntersectionObserver((es)=>{ es.forEach(en=>{ if(en.isIntersecting){ const el=en.target, target=+el.dataset.target; let c=0; const t=setInterval(()=>{ c++; el.textContent=c; if(c>=target) clearInterval(t) },40); cObs.unobserve(el) } }) },{threshold:0.5});
+counters.forEach(c=>cObs.observe(c));
+document.getElementById('demoForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const name=document.getElementById('name').value.trim(), business=document.getElementById('business').value.trim();
+  let phone=document.getElementById('phone').value.replace(/\D/g,'').slice(-10);
+  const type=document.getElementById('type').value, err=document.getElementById('phoneError');
+  if(!name||!business||phone.length!==10){ err.style.display='block'; return; }
+  err.style.display='none';
+  const msg=`Hi Dhivita, I want FREE Demo.%0AName: ${encodeURIComponent(name)}%0ABusiness: ${encodeURIComponent(business)}%0AWhatsApp: ${phone}%0AType: ${encodeURIComponent(type)}`;
+  window.open(`https://wa.me/917420819891?text=${msg}`,'_blank');
+});
 </script>
 </body>
 </html>
